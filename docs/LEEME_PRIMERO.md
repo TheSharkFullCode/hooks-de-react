@@ -8,7 +8,7 @@
 | Campo | Valor |
 |---|---|
 | Nombre | useCustom-Hooks |
-| Repo · rama | Local (sin subir a GitHub todavía) · `main` |
+| Repo · rama | [TheSharkFullCode/hooks-de-react](https://github.com/TheSharkFullCode/hooks-de-react) · `main` |
 | Carpeta local | `OneDrive\Escritorio\Gamma tech\PROYECTOS REACT-PORTAFOLIOS\useCustom-Hooks` |
 | URL publicada | Sin desplegar |
 | Autor | Oscar Rodríguez |

@@ -16,7 +16,7 @@
 - [x] Diseño adaptado al móvil, SEO y Open Graph, versión 2.0.0
 
 ## ⏭️ Siguiente
-- [ ] `git init`, primer commit y subir a GitHub (`TheSharkFullCode/useCustom-Hooks`)
+- [x] Subido a GitHub: `TheSharkFullCode/hooks-de-react`
 - [ ] Desplegar en Netlify o Vercel y poner la URL en `LEEME_PRIMERO.md` y en el portfolio
 - [ ] Imagen para redes (`og:image`) cuando haya URL publicada
 - [ ] Tests con Vitest: `filtrarIndice`, `carritoReducer` y `useHashRoute`
