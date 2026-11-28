@@ -1,0 +1,66 @@
+.box {
+  position: relative;
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-card);
+  margin: 1.1rem 0 1.6rem;
+  overflow: hidden;
+  box-shadow: 0 10px 30px var(--accent-soft);
+}
+
+.box::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 30%, white));
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.1rem;
+  background-color: var(--accent-soft);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.title {
+  color: var(--text-primary);
+}
+
+.vivo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--c-tip);
+  animation: latido 1.6s ease-in-out infinite;
+}
+
+.content {
+  padding: 1.25rem 1.2rem;
+}
+
+@keyframes latido {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--c-tip) 60%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+}

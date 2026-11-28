@@ -1,0 +1,54 @@
+.callout {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.25rem 1.1rem 1.4rem;
+  margin: 1.4rem 0;
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  overflow: hidden;
+}
+
+.callout::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background-color: var(--accent);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.45rem;
+  color: var(--text-primary);
+}
+
+.icono {
+  display: inline-grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: var(--text-on-accent);
+}
+
+.body {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+}
+
+.body ul,
+.body ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.body p:last-child {
+  margin-bottom: 0;
+}

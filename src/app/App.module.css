@@ -1,0 +1,12 @@
+.layout {
+  display: flex;
+  max-width: 90rem;
+  margin: 0 auto;
+  min-height: calc(100vh - var(--nav-height));
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding-bottom: 3rem;
+}

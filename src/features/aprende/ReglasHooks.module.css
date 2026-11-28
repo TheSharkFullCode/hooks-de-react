@@ -1,0 +1,40 @@
+.reglas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.regla {
+  display: flex;
+  gap: 0.9rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: var(--radius-lg);
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+}
+
+.numero {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: var(--text-on-accent);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.titulo {
+  font-size: 1.02rem;
+  margin: 0.15rem 0 0.3rem;
+}
+
+.texto {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}

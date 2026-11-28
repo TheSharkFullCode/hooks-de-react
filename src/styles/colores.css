@@ -1,0 +1,38 @@
+/* ============================================================
+   COLORES · cualquier elemento con data-color="..." recibe su
+   --accent. Los componentes solo usan var(--accent) y sus
+   variantes, nunca un color a mano.
+   ============================================================ */
+:root {
+  --accent: var(--brand);
+}
+
+[data-color='marca'] { --accent: var(--brand); }
+[data-color='aprende'] { --accent: var(--c-aprende); }
+[data-color='hooks'] { --accent: var(--c-hooks); }
+[data-color='css'] { --accent: var(--c-css); }
+[data-color='js'] { --accent: var(--c-js); }
+[data-color='proyectos'] { --accent: var(--c-proyectos); }
+
+[data-color='estado'] { --accent: var(--c-estado); }
+[data-color='contexto'] { --accent: var(--c-contexto); }
+[data-color='referencias'] { --accent: var(--c-referencias); }
+[data-color='efectos'] { --accent: var(--c-efectos); }
+[data-color='rendimiento'] { --accent: var(--c-rendimiento); }
+[data-color='react19'] { --accent: var(--c-react19); }
+[data-color='utilidad'] { --accent: var(--c-utilidad); }
+[data-color='custom'] { --accent: var(--c-custom); }
+
+[data-color='info'] { --accent: var(--c-info); }
+[data-color='tip'] { --accent: var(--c-tip); }
+[data-color='warning'] { --accent: var(--c-warning); }
+[data-color='danger'] { --accent: var(--c-danger); }
+
+/* Variantes que se recalculan con cada --accent */
+:root,
+[data-color] {
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+  --accent-border: color-mix(in srgb, var(--accent) 35%, transparent);
+  --accent-glow: color-mix(in srgb, var(--accent) 28%, transparent);
+  --accent-text: color-mix(in srgb, var(--accent) 82%, var(--text-primary));
+}

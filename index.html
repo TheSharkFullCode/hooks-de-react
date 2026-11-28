@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>useCustom-Hooks · Aprende React 19 con demos en vivo</title>
+    <meta
+      name="description"
+      content="Guía interactiva en español para aprender React 19: los 20 hooks con una demo en vivo cada uno, CSS Modules, JavaScript esencial y mini proyectos."
+    />
+    <meta name="author" content="Oscar Rodríguez" />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="useCustom-Hooks · Aprende React 19 con demos en vivo" />
+    <meta
+      property="og:description"
+      content="Los 20 hooks de React 19 explicados en español, cada uno con su demo interactiva."
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Aplica el tema y el color guardados ANTES de pintar: así no hay destello blanco -->
+    <script>
+      (function () {
+        try {
+          var tema = localStorage.getItem('react-guide-theme');
+          if (tema !== 'light' && tema !== 'dark') {
+            tema = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          document.documentElement.setAttribute('data-theme', tema);
+          var marca = JSON.parse(localStorage.getItem('react-guide-brand'));
+          if (marca) document.documentElement.style.setProperty('--brand-user', marca);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

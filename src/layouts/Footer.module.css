@@ -1,0 +1,85 @@
+.footer {
+  position: relative;
+  margin-top: 2rem;
+  background-color: var(--bg-secondary);
+}
+
+.arcoiris {
+  height: 3px;
+  background: var(--gradient-rainbow);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2rem;
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 1.5rem;
+}
+
+.marca p {
+  margin: 0.8rem 0 0;
+  max-width: 26rem;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.columna {
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+}
+
+.titulo {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+button.enlace:hover,
+a.enlace:hover {
+  color: var(--accent-text);
+}
+
+.punto {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+.firma {
+  margin: 0;
+  padding: 1rem 1.5rem 1.5rem;
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 760px) {
+  .inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .marca {
+    grid-column: 1 / -1;
+  }
+}

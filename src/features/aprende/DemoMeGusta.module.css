@@ -1,0 +1,9 @@
+.latido {
+  animation: latido 0.4s var(--ease-spring);
+}
+
+@keyframes latido {
+  40% {
+    transform: scale(1.12);
+  }
+}

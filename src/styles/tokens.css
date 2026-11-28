@@ -1,0 +1,130 @@
+/* ============================================================
+   TOKENS · la única fuente de colores, fuentes y medidas.
+   Cambia aquí y cambia toda la web (claro y oscuro).
+   ============================================================ */
+:root {
+  color-scheme: light;
+
+  /* Fondos y textos */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f7fb;
+  --bg-tertiary: #eceef6;
+  --bg-card: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --bg-code: #0f1222;
+  --text-code: #e3e7f3;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-on-accent: #ffffff;
+  --border: #e6e8f0;
+  --border-strong: #cfd4e2;
+  --dots: rgba(100, 116, 139, 0.14);
+
+  /* Color de marca (el editor de Proyectos lo cambia con --brand-user) */
+  --brand: var(--brand-user, #4f46e5);
+  --brand-soft: color-mix(in srgb, var(--brand) 12%, transparent);
+  --brand-border: color-mix(in srgb, var(--brand) 35%, transparent);
+
+  /* Arco iris: un color por sección */
+  --c-aprende: #7c3aed;
+  --c-hooks: #0891b2;
+  --c-css: #db2777;
+  --c-js: #d97706;
+  --c-proyectos: #059669;
+
+  /* Un color por categoría de hook */
+  --c-estado: #2563eb;
+  --c-contexto: #7c3aed;
+  --c-referencias: #0d9488;
+  --c-efectos: #ea580c;
+  --c-rendimiento: #ca8a04;
+  --c-react19: #c026d3;
+  --c-utilidad: #4f46e5;
+  --c-custom: #16a34a;
+
+  /* Avisos */
+  --c-info: #2563eb;
+  --c-tip: #16a34a;
+  --c-warning: #d97706;
+  --c-danger: #dc2626;
+
+  --gradient-rainbow: linear-gradient(
+    90deg,
+    var(--c-aprende),
+    var(--c-hooks),
+    var(--c-proyectos),
+    var(--c-js),
+    var(--c-css)
+  );
+
+  /* Tipografía */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Medidas y radios */
+  --nav-height: 4.25rem;
+  --sidebar-width: 17rem;
+  --max-content-width: 56rem;
+  --radius-sm: 0.4rem;
+  --radius-md: 0.7rem;
+  --radius-lg: 1.1rem;
+  --radius-xl: 1.6rem;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.14);
+
+  /* Movimiento */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 260ms cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-primary: #0b0d17;
+  --bg-secondary: #11141f;
+  --bg-tertiary: #1a1e2e;
+  --bg-card: #141826;
+  --bg-glass: rgba(11, 13, 23, 0.72);
+  --bg-code: #070912;
+  --text-primary: #eef1f8;
+  --text-secondary: #b6bdd0;
+  --text-muted: #8a93ab;
+  --text-on-accent: #0b0d17;
+  --border: #23283a;
+  --border-strong: #343b52;
+  --dots: rgba(138, 147, 171, 0.1);
+
+  /* En oscuro, el color de marca se aclara solo para que se lea bien */
+  --brand: color-mix(in srgb, var(--brand-user, #4f46e5) 55%, white);
+
+  --c-aprende: #a78bfa;
+  --c-hooks: #22d3ee;
+  --c-css: #f472b6;
+  --c-js: #fbbf24;
+  --c-proyectos: #34d399;
+
+  --c-estado: #60a5fa;
+  --c-contexto: #a78bfa;
+  --c-referencias: #2dd4bf;
+  --c-efectos: #fb923c;
+  --c-rendimiento: #facc15;
+  --c-react19: #e879f9;
+  --c-utilidad: #818cf8;
+  --c-custom: #4ade80;
+
+  --c-info: #60a5fa;
+  --c-tip: #4ade80;
+  --c-warning: #fbbf24;
+  --c-danger: #f87171;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
