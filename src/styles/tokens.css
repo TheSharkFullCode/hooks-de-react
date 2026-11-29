@@ -13,6 +13,13 @@
   --bg-glass: rgba(255, 255, 255, 0.75);
   --bg-code: #0f1222;
   --text-code: #e3e7f3;
+  --code-comentario: #7f87a6;
+  --code-texto: #8fe3b0;
+  --code-clave: #c4a7ff;
+  --code-numero: #fbbf77;
+  --code-hook: #67e8f9;
+  --code-funcion: #93c5fd;
+  --code-etiqueta: #f9a8d4;
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --text-muted: #64748b;

@@ -1,9 +1,11 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { Check, Copy } from 'lucide-react';
+import { resaltarCodigo } from '../../utils/resaltarCodigo';
 import styles from './CodeBlock.module.css';
 
 export function CodeBlock({ code, title = 'Ejemplo.jsx' }) {
   const [copied, setCopied] = useState(false);
+  const trozos = useMemo(() => resaltarCodigo(code), [code]);
 
   // Quita el "Copiado" a los 1,8 s y limpia el temporizador si te vas antes
   useEffect(() => {
@@ -36,7 +38,17 @@ export function CodeBlock({ code, title = 'Ejemplo.jsx' }) {
         </button>
       </div>
       <pre className={styles.pre}>
-        <code>{code}</code>
+        <code>
+          {trozos.map((t, i) =>
+            t.tipo === 'otro' ? (
+              t.texto
+            ) : (
+              <span key={i} className={styles[t.tipo]}>
+                {t.texto}
+              </span>
+            ),
+          )}
+        </code>
       </pre>
     </div>
   );

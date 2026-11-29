@@ -69,3 +69,13 @@
   line-height: 1.6;
   color: var(--text-code);
 }
+
+/* Colores de sintaxis (tokens --code-* en tokens.css) */
+.comentario { color: var(--code-comentario); font-style: italic; }
+.texto { color: var(--code-texto); }
+.clave { color: var(--code-clave); }
+.valor,
+.numero { color: var(--code-numero); }
+.hook { color: var(--code-hook); font-weight: 600; }
+.funcion { color: var(--code-funcion); }
+.etiqueta { color: var(--code-etiqueta); }

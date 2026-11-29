@@ -85,7 +85,7 @@ src/
 ├── hooks/       useHashRoute, useTheme, useBrandColor, useLocalStorage, useDebounce, useKeyboardShortcut, useFocusTrap
 ├── layouts/     Navbar, Logo, Sidebar, SidebarHooks, SearchModal, PageNav, Footer, Pagina.module.css
 ├── styles/      tokens.css · colores.css · global.css
-├── utils/       esperar, calculos, filtrarIndice
+├── utils/       esperar, calculos, filtrarIndice, resaltarCodigo
 └── main.jsx
 ```
 Más detalle de cada archivo en `docs/ARQUITECTURA.md`.
@@ -119,7 +119,7 @@ El carrito guarda en `localStorage` (`react-guide-cart`) con `useReducer` + `car
 |---|---|---|
 | `PageHeader` | `migas`, `titulo`, `entradilla`, `ilustracion` | Cabecera de cada página |
 | `Toc` | `items: [{ id, label }]` | Índice «En esta página» (botones con scroll, no `#anclas`) |
-| `CodeBlock` | `code`, `title` | Bloque de código oscuro con botón Copiar |
+| `CodeBlock` | `code`, `title` | Bloque de código oscuro con botón Copiar y **colores de sintaxis** (`utils/resaltarCodigo.js` + tokens `--code-*`) |
 | `DemoBox` | `title`, `children` | Caja «En vivo» de las demos |
 | `Callout` | `type` (`info` / `tip` / `warning`), `title` | Avisos con icono |
 | `Badge` | `color?` | Etiquetas |
